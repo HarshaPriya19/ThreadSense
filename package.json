@@ -1,0 +1,26 @@
+{
+  "name": "walmart-cloth-classifier",
+  "version": "1.0.0",
+  "description": "AI-powered clothing classification system for Walmart",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && python main.py",
+    "frontend": "cd frontend && npm run dev",
+    "install-all": "npm install && cd frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "start": "cd frontend && npm run preview"
+  },
+  "keywords": [
+    "walmart",
+    "ai",
+    "clothing",
+    "classification",
+    "sustainability"
+  ],
+  "author": "Walmart Innovation Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+} 
